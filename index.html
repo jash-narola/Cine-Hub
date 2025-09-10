@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineHub - Movie Discovery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🎬 CineHub</div>
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+                <li><a href="#" class="nav-link" data-page="movies">Movies</a></li>
+                <li><a href="#" class="nav-link" data-page="categories">Categories</a></li>
+                <li><a href="#" class="nav-link" data-page="about">About</a></li>
+                <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+            </ul>
+            <div class="search-container">
+                <input type="text" class="search-box" placeholder="Search movies..." id="searchInput">
+                <button class="search-btn" onclick="searchMovies()">🔍</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div id="home" class="page active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1>Welcome to CineHub</h1>
+                    <p>Discover amazing movies, explore different genres, and find your next favorite film.</p>
+                </div>
+            </div>
+            <h2 class="section-title">Featured Movies</h2>
+            <div class="movie-grid" id="featuredMovies"></div>
+            <h2 class="section-title">Latest Releases</h2>
+            <div class="movie-grid" id="latestMovies"></div>
+        </div>
+        <div id="movies" class="page">
+            <h2 class="section-title">All Movies</h2>
+            <div class="movie-grid" id="allMovies"></div>
+        </div>
+        <div id="categories" class="page">
+            <h2 class="section-title">Browse by Categories</h2>
+            <div class="category-filters">
+                <button class="filter-btn active" onclick="filterMovies('all')">All</button>
+                <button class="filter-btn" onclick="filterMovies('action')">Action</button>
+                <button class="filter-btn" onclick="filterMovies('comedy')">Comedy</button>
+                <button class="filter-btn" onclick="filterMovies('drama')">Drama</button>
+                <button class="filter-btn" onclick="filterMovies('horror')">Horror</button>
+                <button class="filter-btn" onclick="filterMovies('romance')">Romance</button>
+                <button class="filter-btn" onclick="filterMovies('sci-fi')">Sci-Fi</button>
+            </div>
+            <div class="movie-grid" id="categoryMovies"></div>
+        </div>
+        <div id="about" class="page">
+            <div class="about-content">
+                <h2>About CineHub</h2>
+                <p>CineHub is your ultimate destination for discovering movies across all genres.</p>
+            </div>
+        </div>
+        <div id="contact" class="page">
+            <div class="contact-form">
+                <h2 class="section-title">Contact Us</h2>
+                <form onsubmit="submitForm(event)">
+                    <div class="form-group">
+                        <label for="name">Full Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject:</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div id="movieModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 class="modal-movie-title" id="modalTitle"></h2>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+    <footer class="footer">
+        <p>&copy; 2024 CineHub - College Project. All rights reserved.</p>
+        <p>Built with HTML, CSS, and JavaScript</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
