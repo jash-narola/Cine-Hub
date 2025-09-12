@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineHub - Categories</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">🎬 CineHub</div>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="movies.html">Movies</a></li>
+        <li><a href="categories.html" class="active">Categories</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="search-container">
+        <input type="text" class="search-box" placeholder="Search movies..." id="searchInput">
+        <button class="search-btn" onclick="searchMovies()">🔍</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Categories Content -->
+  <div class="main-content">
+    <h2 class="section-title">Browse by Categories</h2>
+    <div class="category-filters">
+      <button class="filter-btn active" onclick="filterMovies('all')">All</button>
+      <button class="filter-btn" onclick="filterMovies('action')">Action</button>
+      <button class="filter-btn" onclick="filterMovies('comedy')">Comedy</button>
+      <button class="filter-btn" onclick="filterMovies('drama')">Drama</button>
+      <button class="filter-btn" onclick="filterMovies('horror')">Horror</button>
+      <button class="filter-btn" onclick="filterMovies('romance')">Romance</button>
+      <button class="filter-btn" onclick="filterMovies('sci-fi')">Sci-Fi</button>
+    </div>
+    <div class="movie-grid" id="categoryMovies"></div>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2024 CineHub - College Project. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

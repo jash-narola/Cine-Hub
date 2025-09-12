@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineHub - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">🎬 CineHub</div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="movies.html">Movies</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="search-container">
+        <input type="text" class="search-box" placeholder="Search movies..." id="searchInput">
+        <button class="search-btn" onclick="searchMovies()">🔍</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Home Content -->
+  <div class="main-content">
+    <div class="hero">
+      <div class="hero-content">
+        <h1>Welcome to CineHub</h1>
+        <p>Discover amazing movies, explore different genres, and find your next favorite film.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">Featured Movies</h2>
+    <div class="movie-grid" id="featuredMovies"></div>
+
+    <h2 class="section-title">Latest Releases</h2>
+    <div class="movie-grid" id="latestMovies"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2024 CineHub - College Project. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
